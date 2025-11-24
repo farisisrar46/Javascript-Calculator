@@ -1,0 +1,41 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+
+a{
+    text-decoration: none;
+    color: darkolivegreen;
+}
+
+header{
+    background-color: rgba(21, 43, 23, 0.238);
+    padding: 1em;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    column-gap: 1em;
+}
+
+h1{
+    text-align: center;
+    margin-top: 3em;
+    font-size: 4em;
+}
+
+.center-home {
+    height: 20px;            
+    display: flex;             
+    justify-content: center;    
+    align-items: center;        
+}
+
+.home-link {
+    color: orange;
+    font-size: 2em;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 3em;
+}
+
